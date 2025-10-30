@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <TextView android:id="@+id/textView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="&lt;shape xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;&#xA;    android:shape=&quot;rectangle&quot;>&#xA;&#xA;    &lt;!-- Gradient matching your Flutter colors -->&#xA;    &lt;gradient&#xA;        android:startColor=&quot;#CCE0F7&quot;   &lt;!-- similar to Colors.blue.shade50.withOpacity(0.2) -->&#xA;        android:centerColor=&quot;#F8FAFC&quot;  &lt;!-- Color(0xFFF8FAFC) -->&#xA;        android:endColor=&quot;#FFFFFF&quot;     &lt;!-- Colors.white -->&#xA;        android:angle=&quot;90&quot; />          &lt;!-- vertical gradient -->&#xA;&#xA;    &lt;corners android:radius=&quot;26dp&quot;/>&#xA;&lt;/shape>&#xA;" />
+</selector>

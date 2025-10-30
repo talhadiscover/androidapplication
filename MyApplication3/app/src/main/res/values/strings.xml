@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="talha">talha</string>
+    <string name="uiuxdesign">UIUXDesign</string>
+    <string name="dfxnnewcity">Dfxnnewcity</string>
+    <string name="xxx_gmail_com">xxx@gmail.com</string>
+    <string name="email">Email</string>
+    <string name="update_profile">update profile</string>
+    <string name="heading">heading</string>
+    <string name="hello_cardview">Hello CardView</string>
+    <string name="home">Home</string>
+    <string name="talha_haroon">Talha Haroon</string>
+    <string name="inbound">Inbound</string>
+</resources>

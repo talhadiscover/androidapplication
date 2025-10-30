@@ -1,0 +1,54 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    android:gravity="center_vertical"
+    android:background="@drawable/appbar_bg"
+    android:paddingRight="10dp"
+    android:orientation="horizontal">
+    <LinearLayout
+        android:id="@+id/centerContainer"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/gradient_bg"
+         >
+
+        <TextView
+            android:id="@+id/tvCenterText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="S"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:textSize="15sp"/>
+
+    </LinearLayout>
+    <ImageView
+        android:paddingLeft="10dp"
+        android:id="@+id/imgLogo"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/logo"
+      android:contentDescription="@string/app_name"/>
+    <View
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"/>
+    <LinearLayout
+        android:id="@+id/verticalitem"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/button_border"> <!-- use drawable here -->
+
+        <ImageView
+            android:id="@+id/imgLogo1"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:src="@drawable/ellipsisvertical"
+             />
+    </LinearLayout>
+
+</LinearLayout>
